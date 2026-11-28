@@ -1,0 +1,6 @@
+{
+  "_note": "Exact names only. Tacto's published references are European; none found on the US site as of 2026-11-28.",
+  "tacto_customers_or_references": ["KERN LIEBERS", "HYMER", "VEMAG", "HERMA", "voestalpine", "Nedschroef", "Suss Microtec", "SUSS MicroTec", "KNOLL", "WP Kemper", "Mepal", "Bredenoord", "SW"],
+  "competitors": ["Coupa", "SAP Ariba", "Jaggaer", "Ivalua", "GEP", "Zip", "Fairmarkit", "Keelvar", "Arkestro", "Pactum", "Globality", "Sievo", "Suplari", "aPriori", "Paperless Parts", "Xometry", "Vendavo", "Scoutbee", "Archlet", "Levelpath", "Tealbook", "Didero", "Craft", "Interos", "Everstream", "Oro Labs", "Zycus"],
+  "late_stage": ["Caterpillar", "Deere", "John Deere", "GE", "GE Aerospace", "Honeywell", "3M", "Emerson", "Parker Hannifin", "Illinois Tool Works", "Rockwell Automation", "Eaton", "Cummins", "Boeing", "General Motors", "Ford", "Stellantis", "PACCAR", "Danaher", "Medtronic", "Abbott", "Whirlpool", "Dover", "Ingersoll Rand", "Otis", "Carrier", "Trane", "Johnson Controls"]
+}

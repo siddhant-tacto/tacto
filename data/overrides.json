@@ -1,0 +1,69 @@
+{
+  "_note": "Judgment calls 2026-11-28. Refund figures prove import exposure but are not an ongoing cost, and Astec's figure mixes freight with tariffs, so those rows get partial tariff credit (tariff_quantified false).",
+  "Astec Industries": {
+    "tariff_quantified": false,
+    "first_note": "Brian, your Q3 10-Q cites $29.2 million of costs including freight, duties and tariffs. Tacto builds should-cost models for drawing parts and benchmarks suppliers."
+  },
+  "Enerpac Tool Group": {
+    "tariff_quantified": false,
+    "first_note": "Eric, your 10-K books a $7.2 million IEEPA refund, so tariffs touched your buy. Tacto's should-cost models benchmark supplier prices on drawing parts."
+  },
+  "Titan International": {
+    "tariff_quantified": false,
+    "first_note": "Tony, $8.8 million of tariff refunds this year shows how much Titan imports. Tacto's supplier benchmarks and automated RFQs look for savings across that spend."
+  },
+  "Douglas Dynamics": {
+    "tariff_quantified": false,
+    "first_note": "Sarah, about $3.7 million of IEEPA tariffs refunded or receivable shows real import exposure. Tacto builds should-cost models for drawing parts and benchmarks suppliers."
+  },
+  "Hyster-Yale": {
+    "first_note": "Tracy, your 10-K cites about $100 million of 2025 tariff costs. Tacto builds should-cost models for drawing parts and benchmarks suppliers to find savings.",
+    "tariff_usd": 100000000.0
+  },
+  "Park-Ohio Holdings": {
+    "first_note": "Patrick, you estimated $25 to $35 million of 2025 tariff costs. Tacto's AI agents benchmark suppliers and automate RFQs to find savings on purchased parts.",
+    "tariff_usd": 30000000.0
+  },
+  "Tennant Company": {
+    "first_note": "Fay, you sized 2025 tariffs at about $20 million, around 3% of COGS. Tacto builds should-cost models for drawing parts and automates RFQs.",
+    "tariff_usd": 20000000.0
+  },
+  "Columbus McKinnon": {
+    "first_note": "David, you flagged about $10 million of net tariff impact for first-half fiscal 2026. Tacto's AI agents and supplier benchmarks hunt savings on drawing parts.",
+    "tariff_usd": 10000000.0
+  },
+  "Manitowoc Company": {
+    "first_note": "Brian, your 10-K shows $6.1 million of net 2025 tariff costs. Tacto builds should-cost models for drawing parts and runs automated RFQs across suppliers.",
+    "tariff_usd": 6100000.0
+  },
+  "Twin Disc": {
+    "first_note": "Jeff, your 10-K says tariffs diluted margin about 50 basis points ($1.9 million). Tacto's should-cost models and supplier benchmarks look for savings on machined parts.",
+    "tariff_usd": 1900000.0
+  },
+  "_note2": "tariff_usd = the disclosed tariff cost figure used for sizing (midpoint of ranges; period as disclosed, not annualized). Hand-set from each row's tariff_evidence.",
+  "The Middleby Corporation": {
+    "tariff_usd": 19500000.0
+  },
+  "LCI Industries": {
+    "tariff_usd": 75800000.0
+  },
+  "Strattec Security Corporation": {
+    "tariff_usd": 6000000.0
+  },
+  "Helios Technologies": {
+    "tariff_usd": 8000000.0
+  },
+  "Gentherm Incorporated": {
+    "tariff_usd": null,
+    "tariff_pct": 0.0015
+  },
+  "Stoneridge, Inc.": {
+    "tariff_usd": 1000000.0
+  },
+  "Integer Holdings Corporation": {
+    "tariff_usd": 3000000.0
+  },
+  "Wabash National Corporation": {
+    "tariff_usd": 1000000.0
+  }
+}
