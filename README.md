@@ -1,4 +1,4 @@
-# tacto-prospects
+# tacto
 
 Which US manufacturers need [Tacto](https://www.tacto.ai/us) first? A small, rerunnable prospect model built for my application to Tacto's Founder's Associate (Business Development) role in Chicago (Siddhant Tiwary, [siddhanttiwary.com](https://siddhanttiwary.com)).
 
